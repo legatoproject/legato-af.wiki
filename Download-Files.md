@@ -4,7 +4,7 @@ command-line. The Sierra Wireless Source <a href="http://source.sierrawireless.c
 
 ## Framework     
 
-Download Legato application framework and sample apps from this repository.
+Clone the Legato application framework and sample apps from this repository.
 
 ## Packages     
 
