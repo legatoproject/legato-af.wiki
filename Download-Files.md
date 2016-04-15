@@ -6,9 +6,7 @@ page has useful links.
 
 ## Framework     
 
-Download Legato application framework and sample apps (with open source code) from 
-     
-<a href="http://www.legato.io/">legato.io</a>.     
+Download Legato application framework and sample apps (with open source code) from <a href="http://www.legato.io/">legato.io</a>.     
 
 ## Packages     
 
