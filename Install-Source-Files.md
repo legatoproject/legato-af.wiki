@@ -1,5 +1,3 @@
-# Install Source Files     
-
 After you’ve downloaded the current software packages, setup the target,     
 and you a have GitHub account, you're ready to install Legato.     
 
