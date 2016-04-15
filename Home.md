@@ -1,0 +1,1 @@
+Welcome to the Legato application framework wiki.
