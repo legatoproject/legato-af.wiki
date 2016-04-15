@@ -1,4 +1,3 @@
-# Prep Dev Host     
 
 The Linux development host needs a few things to be set up.     
 
