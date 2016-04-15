@@ -1,7 +1,6 @@
 
 You have to download the Legato app framework and Legato packages to install Legato from the     
-command-line. The Sierra Wireless Source <a href="http://source.sierrawireless.com/legato/">Legato</a>     
-page has useful links.     
+command-line. The Sierra Wireless Source <a href="http://source.sierrawireless.com/legato/">Legato</a> page has useful links.     
 
 ## Framework     
 
