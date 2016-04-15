@@ -1,5 +1,5 @@
 After you’ve downloaded the current software packages, setup the target,     
-and you a have GitHub account, you're ready to install Legato.     
+and you have a GitHub account, you're ready to install Legato.     
 
 ## Toolchain     
 
